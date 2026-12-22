@@ -2,6 +2,9 @@
 
 A futuristic AI-powered multilingual translator web app focused on breaking language barriers through intelligent communication and document translation. Features a premium, minimal, and futuristic glassmorphism UI.
 
+## link :-
+https://mirai-multilingual-ai.streamlit.app/
+
 ## Features
 
 - Translate between 10 popular languages (English, Hindi, French, German, Spanish, Japanese, Korean, Chinese, Russian, Arabic)
